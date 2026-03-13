@@ -1,0 +1,94 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  --color-primary-base: #4a6bfe;
+  --color-primary-hover: #3b5ce6;
+  --color-primary-active: #2d4dcc;
+  --color-white: #ffffff;
+  --color-gray-50: #f7f8fa;
+  --color-gray-100: #f1f2f5;
+  --color-gray-200: #eaebee;
+  --color-gray-500: #6b7280;
+  --color-gray-700: #374151;
+  --color-gray-900: #111827;
+  --color-success-base: #10b981;
+  --color-success-bg: #ecfdf5;
+  --color-warning-base: #f59e0b;
+  --color-warning-bg: #fffbeb;
+  --color-error-base: #ef4444;
+  --color-error-bg: #fef2f2;
+  --border-radius-xl: 16px;
+  --shadow-md: 0 10px 24px -12px rgb(17 24 39 / 0.18);
+  background:
+    radial-gradient(circle at top left, rgba(74, 107, 254, 0.12), transparent 34%),
+    radial-gradient(circle at 88% 14%, rgba(16, 185, 129, 0.08), transparent 24%),
+    linear-gradient(180deg, #fbfcff 0%, #f4f6fb 52%, #eef2f7 100%);
+  font-family: Inter, "Segoe UI", sans-serif;
+  color: var(--color-gray-700);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--color-gray-50);
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+.app-backdrop {
+  background:
+    radial-gradient(circle at 16% 18%, rgba(74, 107, 254, 0.08), transparent 20%),
+    radial-gradient(circle at 82% 78%, rgba(255, 255, 255, 0.72), transparent 28%);
+}
+
+.surface-panel {
+  border: 1px solid var(--color-gray-200);
+  border-radius: var(--border-radius-xl);
+  background: rgba(255, 255, 255, 0.92);
+  box-shadow: var(--shadow-md);
+  backdrop-filter: blur(10px);
+}
+
+.workflow-canvas .react-flow__controls,
+.workflow-canvas .react-flow__minimap {
+  box-shadow: var(--shadow-md);
+  border-radius: var(--border-radius-xl);
+  overflow: hidden;
+}
+
+.workflow-canvas .react-flow__panel {
+  margin: 20px;
+}
+
+.workflow-canvas .react-flow__attribution {
+  display: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
